@@ -173,7 +173,13 @@ document.addEventListener('DOMContentLoaded', () => {
             "t2-author": "Hamad Al-Mazrouei",
             "t2-loc": "Sharjah, UAE",
             "modal-title": "Request Priority Consultation",
-            "modal-desc": "Fill in the details below and our VIP concierge will contact you within 15 minutes to confirm your priority slot."
+            "modal-desc": "Fill in the details below and our VIP concierge will contact you within 15 minutes to confirm your priority slot.",
+            "footer-nav-title": "Navigation",
+            "footer-dept-title": "Departments",
+            "footer-contact-title": "Contact & Location",
+            "footer-address": "9C27+PP3 - Sheikh Zayed St - Dasman - Halwan - Sharjah - UAE",
+            "footer-phone": "+971 6 566 4499",
+            "footer-hours": "Daily: 11:00 AM - 8:00 PM"
         },
         ar: {
             "nav-home": "الرئيسية",
@@ -244,7 +250,13 @@ document.addEventListener('DOMContentLoaded', () => {
             "t2-author": "حمد المرزوقي",
             "t2-loc": "الشارقة، الإمارات",
             "modal-title": "طلب استشارة ذات أولوية",
-            "modal-desc": "املأ بياناتك أدناه وسيتواصل معك منسقنا الطبي خلال ١٥ دقيقة لتأكيد موعدك المفضل."
+            "modal-desc": "املأ بياناتك أدناه وسيتواصل معك منسقنا الطبي خلال ١٥ دقيقة لتأكيد موعدك المفضل.",
+            "footer-nav-title": "الروابط الرئيسية",
+            "footer-dept-title": "الأقسام والخدمات",
+            "footer-contact-title": "العنوان والاتصال",
+            "footer-address": "9C27+PP3 - شارع الشيخ زايد - دسمان - حلوان - الشارقة - الإمارات العربية المتحدة",
+            "footer-phone": "+٩٧١ ٦ ٥٦٦ ٤٤٩٩",
+            "footer-hours": "يومياً: ١١:٠٠ صباحاً - ٨:٠٠ مساءً"
         }
     };
 
